@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ajouter un contact</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Ajouter un contact</h2>
+
+    <form method="POST">
+
+        <label>Nom</label>
+        <input type="text" name="nom" required>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Téléphone</label>
+        <input type="text" name="telephone" required>
+
+        <button type="submit">
+            Ajouter
+        </button>
+
+    </form>
+
+    <a href="/" class="retour">
+        Retour à l'accueil
+    </a>
+
+</div>
+
+</body>
+</html>

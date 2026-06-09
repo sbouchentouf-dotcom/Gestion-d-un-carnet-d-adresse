@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Modifier Contact</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Modifier Contact</h2>
+
+<form method="POST">
+
+<label>Nom</label>
+<input type="text"
+name="nom"
+value="{{ contact[1] }}">
+
+<label>Email</label>
+<input type="email"
+name="email"
+value="{{ contact[2] }}">
+
+<label>Téléphone</label>
+<input type="text"
+name="telephone"
+value="{{ contact[3] }}">
+
+<label>Catégorie</label>
+<input type="text"
+name="categorie"
+value="{{ contact[4] }}">
+
+<label>Adresse</label>
+<input type="text"
+name="adresse"
+value="{{ contact[5] }}">
+
+<label>Fonction</label>
+<input type="text"
+name="fonction"
+value="{{ contact[6] }}">
+
+<label>Entreprise</label>
+<input type="text"
+name="entreprise"
+value="{{ contact[7] }}">
+
+<button type="submit">
+Modifier
+</button>
+
+</form>
+
+<a href="/" class="retour">
+Retour
+</a>
+
+</div>
+
+</body>
+</html>

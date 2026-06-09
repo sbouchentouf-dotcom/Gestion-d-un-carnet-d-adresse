@@ -1,0 +1,12 @@
+class contact:
+    def __init__(self, nom, email, num_tel):
+        assert isinstance(nom, str) and len(nom) > 0
+        assert isinstance(email, str) and "@" in email and "." in email
+        assert isinstance(num_tel, str) and num_tel.isdigit()
+
+        self.nom = nom
+        self.email = email
+        self.num_tel = num_tel
+
+    def __str__(self):
+        return f"{self.nom};{self.email};{self.num_tel}"

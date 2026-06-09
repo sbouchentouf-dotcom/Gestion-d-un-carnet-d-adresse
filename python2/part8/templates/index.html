@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contacts</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Gestion des Contacts</h1>
+
+<a href="/ajouter " class="ajouter-btn">Ajouter un contact</a>
+
+<div class="search-box">
+   <form action="/recherche">
+     <input type="text" name="mot">
+    <button type="submit">Rechercher</button>
+   </form>
+</div>
+<table border="2" >
+
+<tr>
+    <th>Nom</th>
+    <th>Email</th>
+    <th>Téléphone</th>
+    <th>Catégorie</th>
+    <th>Adresse</th>
+    <th>Fonction</th>
+    <th>Entreprise</th>
+    <th>Modifier</th>
+    <th>Supprimer</th>
+    <th>Email</th>
+    <th>WhatsApp</th>
+    
+
+</tr>
+
+{% for c in contacts %}
+
+<tr>
+
+<td>{{ c[1] }}</td>
+<td>{{ c[2] }}</td>
+<td>{{ c[3] }}</td>
+<td>{{ c[4] }}</td>
+<td>{{ c[5] }}</td>
+<td>{{ c[6] }}</td>
+<td>{{ c[7] }}</td>
+<td >
+
+<a href="/modifier/{{ c[0] }}">
+Modifier
+</a>
+</td>
+<td >
+<a href="/supprimer/{{ c[0] }}">
+Supprimer
+</a>
+
+</td>
+<td>
+    <a href="/email/{{ c[0] }}">
+        Envoyer Email
+    </a>
+</td>
+
+<td>
+    <a href="/whatsapp/{{ c[0] }}">
+        WhatsApp
+    </a>
+</td>
+
+
+</tr>
+
+{% endfor %}
+
+</table>
+<a href="/logout" class="logout-btn">
+    Déconnexion
+</a>
+
+</body>
+</html>
